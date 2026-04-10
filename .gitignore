@@ -1,0 +1,9 @@
+# Authenticator data (sensitive)
+battlenet_authenticator_*.json
+battlenet_authenticator_*.png
+reconstructed_*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
